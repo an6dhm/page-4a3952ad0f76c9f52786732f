@@ -1,0 +1,74 @@
+{
+  "version": 2,
+  "template_version": "3a528c553883e59d7cfa",
+  "page_size": 20,
+  "site_id": "c60f12698bb07e76fe98b152",
+  "owner": "an6dhm",
+  "repo": "page-4a3952ad0f76c9f52786732f",
+  "title": "奇异のtravel",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "4a3952ad0f76c9f52786732f",
+      "a": "奇异のtravel",
+      "b": "",
+      "entity": "奇异のtravel",
+      "brand": "奇异のtravel",
+      "separator": "",
+      "path": "index.html",
+      "hash": "4e5c07f57790a47dcda79bdce720b51b28ded7657fa53fa654c52fcf6ec916d5",
+      "content": {
+        "keyword1": "奇异のtravel",
+        "keyword2": "",
+        "primary_entity": "奇异のtravel",
+        "plans": [],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "奇异のtravel 是一个面向旅行人群的网络工具品牌，专注在出发前、旅途中、回到住处三个阶段，提供清晰的连接思路、套餐选择与使用建议，帮助你在陌生城市也能稳定地完成工作与联络。",
+          "AI_DESCRIPTION": "奇异のtravel 是一个面向旅行人群的网络工具品牌，专注在出发前、旅途中、回到住处三个阶段，提供清晰的连接思路、套餐选择与使用建议，帮助你在陌生城市也能稳定地完成工作与联络。"
+        },
+        "_brand_page": {
+          "version": 3,
+          "body": "<style>\n*,*::before,*::after{box-sizing:border-box}\nhtml,body{margin:0;padding:0;background:#0a0a0a;color:#f5f5f5;font-family:\"PingFang SC\",\"Hiragino Sans GB\",\"Microsoft Yahei\",sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}\na{color:#c6ff3d;text-decoration:none;border-bottom:1px solid rgba(198,255,61,.3)}\na:hover{background:#c6ff3d;color:#0a0a0a}\n.wrap{max-width:1100px;margin:0 auto;padding:0 24px}\n.crumb{border-bottom:1px solid rgba(198,255,61,.15);padding:14px 0;font-size:13px;color:#888;letter-spacing:.04em}\n.crumb span{color:#c6ff3d}\n.crumb a{color:#bbb;border-bottom:none}\n.crumb a:hover{color:#0a0a0a;background:#c6ff3d}\n.toc{display:flex;flex-wrap:wrap;gap:6px 18px;padding:12px 0 18px;font-size:13px;border-bottom:1px solid rgba(198,255,61,.15)}\n.toc a{color:#bbb;border-bottom:none;padding:4px 10px;border:1px solid rgba(198,255,61,.25);border-radius:2px}\n.toc a:hover{background:#c6ff3d;color:#0a0a0a;border-color:#c6ff3d}\n.essay{padding:80px 0 60px;border-bottom:1px solid rgba(198,255,61,.15)}\n.eyebrow{font-size:13px;letter-spacing:.3em;color:#c6ff3d;margin-bottom:24px;text-transform:uppercase}\n.essay h1{font-size:46px;line-height:1.2;margin:0 0 28px;font-weight:700;letter-spacing:-.01em}\n.essay h1 em{font-style:normal;color:#c6ff3d}\n.essay .lede{font-size:19px;color:#cfcfcf;max-width:680px;margin:0 0 32px}\n.essay p{max-width:680px;color:#bdbdbd;font-size:16px;margin:0 0 18px}\n.essay p strong{color:#f5f5f5}\n.essay .by{font-size:13px;color:#666;margin-top:32px;letter-spacing:.05em}\n.essay .by b{color:#c6ff3d;font-weight:500}\nsection{padding:72px 0;border-bottom:1px solid rgba(198,255,61,.15)}\nsection:last-of-type{border-bottom:none}\nh2{font-size:30px;margin:0 0 8px;font-weight:600}\nh2 .num{color:#c6ff3d;font-size:18px;margin-right:14px;font-weight:400;letter-spacing:.1em}\n.subtitle{color:#888;margin:0 0 36px;font-size:15px;max-width:600px}\n.notes{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px;margin-top:8px}\n.note{position:relative;padding:28px 24px 60px;border:1px solid rgba(198,255,61,.18);overflow:hidden}\n.note .big{position:absolute;right:-6px;bottom:-22px;font-size:120px;font-weight:700;color:rgba(198,255,61,.08);line-height:1;letter-spacing:-.04em}\n.note h3{font-size:17px;margin:0 0 10px;color:#f5f5f5}\n.note p{margin:0;font-size:14px;color:#a0a0a0}\n.compare{width:100%;border-collapse:collapse;margin-top:24px;font-size:14px}\n.compare th,.compare td{border:1px solid rgba(198,255,61,.2);padding:16px 14px;text-align:left;vertical-align:top}\n.compare th{background:#111;color:#c6ff3d;font-weight:500;font-size:13px;letter-spacing:.05em;text-transform:uppercase}\n.compare td.feat{background:#0d0d0d}\n.compare tr.featured td{background:rgba(198,255,61,.05)}\n.compare tr.featured td:first-child{border-left:3px solid #c6ff3d}\n.compare .badge{display:inline-block;background:#c6ff3d;color:#0a0a0a;font-size:11px;padding:2px 8px;margin-left:8px;font-weight:600;letter-spacing:.05em}\n.compare .price{font-size:22px;color:#f5f5f5;font-weight:600}\n.compare .price small{font-size:12px;color:#888;font-weight:400;display:block;margin-top:2px;letter-spacing:.02em}\n.compare ul{margin:0;padding-left:18px;color:#bdbdbd}\n.compare ul li{margin-bottom:6px}\n.faqwrap{display:grid;grid-template-columns:1fr 1fr;gap:48px;margin-top:24px}\n.faqcol h3{font-size:14px;letter-spacing:.2em;color:#c6ff3d;text-transform:uppercase;margin:0 0 20px;font-weight:500}\n.faqitem{margin-bottom:24px;padding-bottom:24px;border-bottom:1px solid rgba(198,255,61,.15)}\n.faqitem:last-child{border-bottom:none}\n.faqq{font-size:16px;color:#f5f5f5;margin:0 0 10px;font-weight:500}\n.faqq::before{content:\"Q · \";color:#c6ff3d}\n.faqitem p{margin:0;color:#a8a8a8;font-size:14px}\n.faqitem p::before{content:\"A · \";color:#666;font-weight:500}\n.talk{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-top:24px}\n.bubble{padding:22px 24px;position:relative;font-size:15px;color:#cfcfcf}\n.bubble.q{background:#0d0d0d;border-left:3px solid #c6ff3d}\n.bubble.a{background:rgba(198,255,61,.04);border-right:3px solid #c6ff3d}\n.bubble::before{content:attr(data-who);display:block;font-size:11px;letter-spacing:.2em;color:#888;margin-bottom:8px;text-transform:uppercase}\nfooter{padding:48px 0;border-top:1px solid rgba(198,255,61,.15);margin-top:40px;font-size:13px;color:#666}\nfooter .grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:32px}\nfooter h4{font-size:13px;letter-spacing:.2em;color:#c6ff3d;margin:0 0 12px;text-transform:uppercase;font-weight:500}\nfooter ul{list-style:none;padding:0;margin:0}\nfooter li{margin-bottom:6px}\nfooter li a{color:#999;border-bottom:none}\nfooter li a:hover{color:#c6ff3d;background:none}\nfooter .legal{margin-top:32px;padding-top:20px;border-top:1px solid rgba(198,255,61,.1);color:#555;font-size:12px;line-height:1.7}\n@media(max-width:780px){\n.essay h1{font-size:32px}\n.essay .lede{font-size:17px}\nh2{font-size:24px}\n.compare{display:block;overflow-x:auto;white-space:nowrap}\n.faqwrap,.talk{grid-template-columns:1fr;gap:32px}\nfooter .grid{grid-template-columns:1fr}\n.toc{gap:4px 10px}\n.note .big{font-size:90px}\n}\n</style><main>\n\n<nav class=\"crumb\">\n<div class=\"wrap\">\n<a href=\"#top\">首页</a> · <a href=\"#essay\">旅行专栏</a> · <a href=\"#think\">三个阶段</a> · <a href=\"#plans\">套餐与价格</a> · <a href=\"#talk\">读者来信</a> · <a href=\"#faq\">常见问题</a>\n<span>奇异のtravel · 旅行人群的网络工具</span>\n</div>\n</nav>\n\n<div class=\"wrap\">\n<div class=\"toc\" id=\"top\">\n<a href=\"#essay\">写在出发前</a>\n<a href=\"#think\">三个阶段</a>\n<a href=\"#plans\">套餐对照</a>\n<a href=\"#talk\">读者来信</a>\n<a href=\"#faq\">常见问题</a>\n</div>\n</div>\n\n<article class=\"essay\" id=\"essay\">\n<div class=\"wrap\">\n<div class=\"eyebrow\">ISSUE 01 / 出发前夜</div>\n<h1>奇异のtravel · 在每一次<em>出发</em>之前，先把网络理顺</h1>\n<p class=\"lede\">旅行从来不只是行李与机票。当你走出公寓的那一刻，门锁、视频会议、远方的家人、正在跑的脚本，都在同一根看不见的电线上等待回应。</p>\n<p>我们见过太多次相似的开场——凌晨四点，手机亮起，行程单还没看，邮箱里却先跳出一封需要立刻回复的工作邮件。也见过另一种版本：抵达民宿的那一刻，门卡、转换插头、SIM 卡三件事一起压在行李箱上，而唯一能让你立刻进入状态的，反而是那条连得上的网络。</p>\n<p>所以<strong>奇异のtravel</strong>想做的事情很简单：把网络从\"临场才解决的问题\"挪到\"出发前就已经整理好的状态\"。不是承诺一个永远不掉线的世界，而是把掉线之后重新接上的时间，压到最短。</p>\n<p>这篇文章写给那些<span>把工作装进背包</span>的人、写给换城市生活的朋友，也写给那些每年只出远门两次、却希望那两次都安稳的人。下面三个阶段，是奇异のtravel 在过去一年里反复听到、反复回答过的问题——出发前、旅途中、回到住处。</p>\n<p class=\"by\">撰文 · <b>奇异のtravel 编辑部</b></p>\n</div>\n</article>\n\n<section id=\"think\">\n<div class=\"wrap\">\n<h2><span class=\"num\">01</span>三个阶段，三种不同的用法</h2>\n<p class=\"subtitle\">不是越贵越好，而是先想清楚自己在哪一站。下面是编辑部整理的常见思路。</p>\n<div class=\"notes\">\n<div class=\"note\">\n<div class=\"big\">01</div>\n<h3>出发前夜</h3>\n<p>测试本地连接、下载离线地图、把常用客户端装到笔记本和手机上。把\"明天才能发现的问题\"留到今天解决。</p>\n</div>\n<div class=\"note\">\n<div class=\"big\">02</div>\n<h3>途中切换</h3>\n<p>民宿、酒店、青旅、咖啡馆，每换一个地方就要重新面对不同的网络环境。奇异のtravel 的目标是让切换尽量不需要重新思考。</p>\n</div>\n<div class=\"note\">\n<div class=\"big\">03</div>\n<h3>回到住处</h3>\n<p>适合把工作挪到餐厅、客厅的旅行者，稳定的家居网络是一晚是否能安静写完东西的前提。</p>\n</div>\n<div class=\"note\">\n<div class=\"big\">04</div>\n<h3>跨设备同步</h3>\n<p>笔记本、手机、平板常常同时在线。多设备并行，意味着你需要的是一种\"统一身份\"，而不是每个客户端单独登录一遍。</p>\n</div>\n</div>\n</div>\n</section>\n\n<section id=\"plans\">\n<div class=\"wrap\">\n<h2><span class=\"num\">02</span>套餐与价格</h2>\n<p class=\"subtitle\">三个梯度，覆盖从偶尔出行到长期数字游民的不同需要。以下信息以页面公布为准。</p>\n<table class=\"compare\">\n<thead>\n<tr>\n<th>套餐</th>\n<th>价格</th>\n<th>流量配额</th>\n<th>同时在线设备</th>\n<th>主要权益</th>\n</tr>\n</thead>\n<tbody>\n<tr class=\"feat\">\n<td><b>基础版</b></td>\n<td><span class=\"price\">¥15<small>/月</small></span><br><small>按年付仅需 ¥150/年</small></td>\n<td>每月 100GB 极速流量</td>\n<td>支持 3 台设备同时在线</td>\n<td><ul><li>解锁基础流媒体</li><li>普通线路节点池</li></ul></td>\n</tr>\n<tr class=\"featured\">\n<td><b>旗舰版</b><span class=\"badge\">推荐</span></td>\n<td><span class=\"price\">¥35<small>/月</small></span><br><small>按年付仅需 ¥350/年</small></td>\n<td>每月 300GB 极速流量</td>\n<td>支持 5 台设备同时在线</td>\n<td><ul><li>全节点原生流媒体解锁</li><li>IPLC 专线游戏加速优化</li><li>7x24 优先工单支持</li></ul></td>\n</tr>\n<tr class=\"feat\">\n<td><b>团队版</b></td>\n<td><span class=\"price\">¥85<small>/月</small></span><br><small>按年付仅需 ¥850/年</small></td>\n<td>每月 1000GB 极速流量</td>\n<td>支持 20 台设备同时在线</td>\n<td><ul><li>VIP 专属高带宽节点</li><li>支持企业定制路由</li><li>专属客户经理服务</li></ul></td>\n</tr>\n</tbody>\n</table>\n<p>购买与下载入口请以站内最新公告为准，本页面不直接提供交易链接。</p>\n</div>\n</section>\n\n<section id=\"talk\">\n<div class=\"wrap\">\n<h2><span class=\"num\">03</span>读者来信：一组常见对话</h2>\n<p class=\"subtitle\">编辑部从邮件与留言里挑出几段，覆盖了大多数人在出发前夜都会想到的问题。</p>\n<div class=\"talk\">\n<div class=\"bubble q\">\n我每年出差三次，每次两到三周，是不是基础版就够用了？\n</div>\n<div class=\"bubble a\">\n出差为主的行程，流量消耗主要取决于视频会议与远程桌面。如果每天视频会议不超过两小时，基础版的 100GB 通常够用；如果经常演示或长时间共享屏幕，更建议直接选旗舰版。\n</div>\n<div class=\"bubble q\">\n我是数字游民，一年中大部分时间在不同城市之间移动，笔记本和手机要同时在线。\n</div>\n<div class=\"bubble a\">\n长期移动办公，建议优先看设备数量和工单响应速度。旗舰版的五台设备、优先工单支持会更省心；如果还带着团队成员一起移动，可以直接评估团队版的并发能力。\n</div>\n<div class=\"bubble q\">\n套餐里的\"原生流媒体解锁\"具体是什么意思？\n</div>\n<div class=\"bubble a\">\n它指的是在节点所在地区直接以本地身份访问常见流媒体平台，减少因地区识别造成的画面降级或功能受限。基础版仅覆盖部分平台，更完整的覆盖在旗舰版与团队版中提供。\n</div>\n</div>\n</div>\n</section>\n\n<section id=\"faq\">\n<div class=\"wrap\">\n<h2><span class=\"num\">04</span>常见问题</h2>\n<p class=\"subtitle\">下面这些问题是编辑部最近被问得最多的，回答以本页公开信息为准。</p>\n<div class=\"faqwrap\">\n<div class=\"faqcol\">\n<h3>关于套餐</h3>\n<div class=\"faqitem\">\n<p class=\"faqq\">三个套餐之间的主要差别是什么？</p>\n<p>差别集中在流量额度、同时在线设备数量，以及附加权益的覆盖范围。基础版适合轻度出差，旗舰版覆盖更完整的流媒体与专线优化，团队版面向多人并发与定制需求。</p>\n</div>\n<div class=\"faqitem\">\n<p class=\"faqq\">按月付和按年付可以中途切换吗？</p>\n<p>可以。具体切换规则以购买页面的最新说明为准，切换通常不会影响当前剩余的可用时长。</p>\n</div>\n<div class=\"faqitem\">\n<p class=\"faqq\">套餐里写明的流量用完之后会怎样？</p>\n<p>页面公布的是各档位的月度配额，超额后的限速规则以站内公告为准，建议在高强度使用前留意本月剩余流量。</p>\n</div>\n<div class=\"faqitem\">\n<p class=\"faqq\">团队版里的\"专属客户经理\"是什么？</p>\n<p>是为团队版用户配备的固定对接人，主要负责需求整理、问题跟进与定制方案的沟通，减少在不同工单之间反复说明情况。</p>\n</div>\n</div>\n<div class=\"faqcol\">\n<h3>关于使用</h3>\n<div class=\"faqitem\">\n<p class=\"faqq\">我应该什么时候开始测试网络？</p>\n<p>建议在出发前一到两天完成基础测试，这样有时间更换节点、调整客户端设置，而不是在机场或高铁上临时处理。</p>\n</div>\n<div class=\"faqitem\">\n<p class=\"faqq\">笔记本和手机可以同时登录吗？</p>\n<p>可以，套餐中的\"同时在线设备数\"就是为这种场景设置的上限。基础版支持 3 台，旗舰版支持 5 台，团队版支持 20 台。</p>\n</div>\n<div class=\"faqitem\">\n<p class=\"faqq\">在民宿或酒店的网络里使用，需要做特殊设置吗？</p>\n<p>大多数情况下保持客户端默认设置即可。如果遇到 captive portal（登录页认证）弹不出来的情况，先在浏览器里完成认证，再启动连接。</p>\n</div>\n<div class=\"faqitem\">\n<p class=\"faqq\">回到住处之后还需要一直开着客户端吗？</p>\n<p>这取决于你在住处主要做什么。如果以浏览和文档为主，可以按需启动；如果涉及远程桌面、视频会议或不稳定网络下的工作，建议保持后台运行。</p>\n</div>\n</div>\n</div>\n</div>\n</section>\n\n</main>\n\n<footer>\n<div class=\"wrap\">\n<div class=\"grid\">\n<div>\n<h4>关于奇异のtravel</h4>\n<p>奇异のtravel 面向旅行人群提供网络工具与连接方案，关注的不是某一刻的网速，而是出发前、旅途中、回到住处三个阶段是否都能维持稳定的工作与联络状态。</p>\n</div>\n<div>\n<h4>页面目录</h4>\n<ul>\n<li><a href=\"#essay\">写在出发前</a></li>\n<li><a href=\"#think\">三个阶段</a></li>\n<li><a href=\"#plans\">套餐与价格</a></li>\n<li><a href=\"#talk\">读者来信</a></li>\n<li><a href=\"#faq\">常见问题</a></li>\n</ul>\n</div>\n<div>\n<h4>说明</h4>\n<ul>\n<li>本页信息仅供参考</li>\n<li>套餐内容以购买页面为准</li>\n<li>不直接提供下载交易链接</li>\n</ul>\n</div>\n</div>\n<div class=\"legal\">\n本站所列价格、流量与权益仅作为当前页面公布信息，最终以奇异のtravel 最新公告为准。\n</div>\n</div>\n</footer>",
+          "hash": "da98cce569d40bc3e45fb3dd0fcf3ebf9bc1e7ea942eef01e0d0e0c3bb900f03",
+          "seo": {
+            "title": "奇异のtravel — 在每一次出发之前，先把网络理顺",
+            "keywords": "奇异のtravel,网络工具,出行上网,旅行通信,跨区网络,数字游民",
+            "description": "奇异のtravel 是一个面向旅行人群的网络工具品牌，专注在出发前、旅途中、回到住处三个阶段，提供清晰的连接思路、套餐选择与使用建议，帮助你在陌生城市也能稳定地完成工作与联络。"
+          },
+          "provider": "grok",
+          "model": "MiniMax-M3",
+          "design": {
+            "no": "8740",
+            "hero": "5 长文叙事开篇，像专栏文章",
+            "palette": "1 墨黑配荧光绿",
+            "nav": "5 页面顶部面包屑加目录",
+            "card": "5 编号大字压底",
+            "plans_view": "1 横向对比表格",
+            "faq_view": "1 双栏问答",
+            "tone": "5 问答引导式",
+            "order": "首屏优先，其余区块由 AI 根据已选构图和信息关系安排"
+          }
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "uvcgzdj.cn",
+    "host": "p-13f943820c.uvcgzdj.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804",
+    "prefix_mode": "auto"
+  },
+  "friendlinks": [],
+  "file_hashes": {
+    "index.html": "52532b2ec05145b18100d208e9d955af64e5d718fe968196d63223ed936d3d34",
+    "sitemap.xml": "66fb6a51bca930fe0308bebe16ad0422ab1b5c0ecc9c25ddc12145a224ab274a",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "4e6cc12c877cbd64f31adc1ca488e62a2e9450ef87fe12765e3d1781161187c6",
+    "robots.txt": "459d71ee230d582d34a55c4db9e6aefe8bfa3a2677814e0e6ee6b447029d089f",
+    "8cda84fcad58fb13fa831dfaa0f48e8b.txt": "b95a13a40aa53ea13299fa36d6ace2d2ef3ba6d9881d19785f74a3373738131e"
+  },
+  "revision": "705e658a557c05026efbb6a5b1296375b3df8b1c48cfc9f9c6383bf193d5b75f"
+}
